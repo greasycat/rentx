@@ -1,0 +1,47 @@
+[project]
+name = "rentx"
+version = "0.1.0"
+description = "Explore places to rent — search, review, report, contact."
+authors = [
+    { name = "greasycat", email = "131315c@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "playwright>=1.50",
+    "pydantic>=2.7",
+    "pydantic-settings>=2.5",
+    "pandas>=2.2",
+    "pyarrow>=17",
+    "tenacity>=9",
+    "structlog>=24",
+    "typer>=0.12",
+    "pyyaml>=6",
+    "python-dotenv>=1",
+    "vadersentiment>=3.3",
+    "langdetect>=1.0.9",
+    "dateparser>=1.2",
+    "rapidfuzz>=3.9",
+    "flask>=3",
+]
+
+[project.scripts]
+rentx = "rentx.cli:app"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "pytest-asyncio>=0.24",
+    "ruff>=0.6",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.8,<0.12.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"

@@ -1,0 +1,36 @@
+{
+  "cat1": {
+    "searchResults": {
+      "listResults": [
+        {
+          "detailUrl": "/homedetails/123-Main-St-Tucson-AZ-85701/12345_zpid/",
+          "address": "123 Main St, Tucson, AZ 85701",
+          "buildingName": "Test Apartments",
+          "price": "$1,200/mo",
+          "beds": 1,
+          "baths": 1,
+          "area": 600,
+          "amenities": ["A/C", "in-unit laundry"],
+          "latLong": {"latitude": 32.2, "longitude": -110.9},
+          "brokerName": "ACME Realty"
+        },
+        {
+          "detailUrl": "/b/sunset-villas-tucson-az/abc-zpid/",
+          "address": "456 Sunset Blvd, Tucson, AZ 85702",
+          "communityName": "Sunset Villas",
+          "units": [
+            {"beds": 1, "baths": 1, "sqft": 700, "price": "$1,350", "unit": "A2"},
+            {"beds": 2, "baths": 2, "sqft": 1000, "price": "$1,800", "unit": "B1"}
+          ],
+          "amenities": ["pool", "fitness center", "pets allowed"],
+          "latLong": {"latitude": 32.21, "longitude": -110.95},
+          "brokerageName": "Sunset Mgmt"
+        },
+        {
+          "address": "no detail url skipped",
+          "price": "$1,000"
+        }
+      ]
+    }
+  }
+}
